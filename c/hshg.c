@@ -819,7 +819,7 @@ _2D(
 
             for(cur_x = min_cell_x; cur_x <= max_cell_x; ++cur_x)
             {
-                const _hshg_cell_t cell =
+                const _hshg_cell_sq_t cell =
                     grid_get_idx(grid, cur_x _2D(, cur_y) _3D(, cur_z));
 
                 loop_over(grid->cells[cell]);
